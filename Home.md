@@ -15,7 +15,8 @@ Point and click
 Nivel de saúde mental
 Puzzles
 Diálogos como forma de "combate"
-	
+
+### Tarefas
 Luis: punto 1 (Intruducción), punto 6 (plataformas)
 Jonatan: punto 2 (Background)
 Antía: Punto 7 (Arte e estética)
