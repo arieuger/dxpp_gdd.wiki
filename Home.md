@@ -6,8 +6,11 @@ Point & Click (aventura gráfica), RPG narrativo, escenarios pechados, dificulta
 	 
 ## 1. HISTORIA / CONCEPTO
 **Reinterpretación actual dos Mitos de Cthulhu (Lovecraft)**
+
 **Personaxe principal:** Investigador/a que descubre que Dagon e Hydra poderán espertar a Cthulhu.
+
 **Obxetivo:** Convencer aos deuses de que non esperten a Cthulhu ou convertirse en profundo.
+
 **Ambientación:** Momento actual, Fisterra (Enfrontaremonos a Dagon e Hydra, deuses do mar)
 
 ## 2. MECÁNICAS DESTACADAS
