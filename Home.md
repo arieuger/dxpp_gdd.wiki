@@ -1,7 +1,7 @@
 ## BRAINSTORMING
 
 ### Referencias:
-Dysco Elysium
+Disco Elysium
 Point & Click (aventura gráfica), RPG narrativo, escenarios pechados, dificultade media
 	 
 ## 1. HISTORIA / CONCEPTO
