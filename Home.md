@@ -21,5 +21,7 @@ Diálogos como forma de "combate"
 
 ### Tarefas
 Luis: punto 1 (Intruducción) que sera o arquivo 2_*, punto 6 (plataformas) arquivo 7_*
+
 Jonatan: punto 2 (Background) arquivo 3_*
+
 Antía: Punto 7 (Arte e estética) arquivo 8_*
